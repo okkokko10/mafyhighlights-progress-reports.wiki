@@ -9,8 +9,8 @@ Product Vision:
 ![unchanged from last review 2](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/main/Visual%20Study%20Highlights%20-%20Product%20Vision.jpg)
 Definition of Done:  
 ![unchanged](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/d071068cd471e1e791a41b7120699066dfb7cb15/dod2.png)
-x Product Backlog:  
-![x alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/d071068cd471e1e791a41b7120699066dfb7cb15/pb2.png)
-x Sprint 5 Backlog:  
-![x alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/d071068cd471e1e791a41b7120699066dfb7cb15/sprint_backlog_goals.png)
-![x alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/3420d10c0a540448dbb70f1b08a64ae22c6a2917/backlog_composed.png)
+Product Backlog:  
+![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/e7bae086ea2600900f5f1693bec155474293fe8e/productbacklog3.png)
+Sprint 7 Backlog:  
+![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/d071068cd471e1e791a41b7120699066dfb7cb15/sprint_backlog_goals.png)
+![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/e7bae086ea2600900f5f1693bec155474293fe8e/sprintbacklog3.png)
