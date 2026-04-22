@@ -1,9 +1,9 @@
 
-x [x Technical Overview](https://docs.google.com/document/d/1rHmNKcIxBitc_XMAc-vJ9ZJsqqNxmnhD3FocyXm1DgA/edit?usp=drive_link)
+[Technical Overview](https://docs.google.com/document/d/1tJ8JCxJZrhpq-TBQiuMHIQWZP3m1pxUXsJbIHzCqKcE/edit?usp=drive_link)
 
-x [x Process Overview](https://docs.google.com/document/d/1JwuJbIbyEjWBMSehJ51V3EC59j8lByx_IjveXpQyFOY)
+[Process Overview](https://docs.google.com/document/d/1JwuJbIbyEjWBMSehJ51V3EC59j8lByx_IjveXpQyFOY)
 
-x [x Progress Report 2](https://docs.google.com/presentation/d/1TOL9vummElg5N8eelBChs3HMbn7URcvLtXtGzxRjk4Y/edit?usp=drive_link)
+[Progress Report 3](https://docs.google.com/presentation/d/1k3xAq-7KbJQ8BYWHo8q0wU2QP2d7I6NWG4oiIdZsUxI/edit?usp=drive_link)
 
 Product Vision:
 ![unchanged from last review 2](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/main/Visual%20Study%20Highlights%20-%20Product%20Vision.jpg)
