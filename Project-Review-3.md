@@ -12,5 +12,5 @@ Definition of Done:
 Product Backlog:  
 ![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/e7bae086ea2600900f5f1693bec155474293fe8e/productbacklog3.png)
 Sprint 7 Backlog:  
-![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/d071068cd471e1e791a41b7120699066dfb7cb15/sprint_backlog_goals.png)
+![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/a8d3f80a5019a0a891da814e30c564e1a3b56c41/productbacklogthis3.png)
 ![alt](https://github.com/okkokko10/mafyhighlights-progress-reports/blob/e7bae086ea2600900f5f1693bec155474293fe8e/sprintbacklog3.png)
